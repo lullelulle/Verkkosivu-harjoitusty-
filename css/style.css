@@ -36,6 +36,12 @@ header {
     margin: 0 1rem 1rem 0;
 }
 
+nav {
+    position: sticky;
+    top: 1.5em;
+    align-self: start;
+}
+
 .nav-item {
     display: block;
     font-size: 1.25em;
@@ -49,7 +55,7 @@ header {
 }
 
 .nav-item:hover {
-    transform: scale(1.05);
+    transform: scale(1.025);
     text-decoration: underline;
 }
 
@@ -88,6 +94,26 @@ p {
     margin: 0;
 }
 
+
+.video {
+    max-width: 800px;
+    margin-top: 1.5em;
+}
+
+.video iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
+
+.video figcaption {
+    font-size: 0.8rem;
+    color: #666;
+    margin-top: 0.5em;
+}
+
+
 @media (max-width: 700px) {
     #content {
         grid-template-columns: 1fr;
@@ -103,5 +129,9 @@ p {
 
     article {
         font-size: 1em;
+    }
+    
+    nav {
+        position: static;
     }
 }
