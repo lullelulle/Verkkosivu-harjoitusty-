@@ -12,32 +12,44 @@
 </head>
 
 <body>
-    <div>
-        <header>
-            <img src="./images/Oulu_S (3).png" class="header-logo" alt="Oulu">
-        </header>
-
-        <div id="content">
-            <nav>
+    <header>
+        <div class="header-inner">
+            <nav aria-label="Päävalikko">
                 <a href="index.html" class="nav-item">Etusivu</a>
                 <a href="index2.html" class="nav-item">Walter White</a>
-                <a href="index3.html" class="nav-item">Hank Schrader</a>
+                <a href="index3.html" class="nav-item" aria-current="page">Hank Schrader</a>
                 <a href="index4.html" class="nav-item">Mike Ehrmantraut</a>
             </nav>
-
-            <article>
-                <h1>Hank Schrader</h1>
-                <img src="./images/hank.png" alt="Hank" class="portrait">
-                <p>Hank Schrader on Walter Whiten lanko ja DEA:n agentti Albuquerquessa. Hän on rempseä, itsevarma ja vahva työssään. Hän jahtaa sinnikkäästi mysteeristä Heisenbergiä tietämättä, että tämä on hänen oma sukulaisensa.</p>
-            </article>
+            <img src="./images/Oulu_S (3).png" class="header-logo" alt="Oulu">
         </div>
+    </header>
 
+    <div id="content">
+        <article>
+            <h1>Hank Schrader</h1>
+            <figure class="portrait">
+                <img src="./images/hank.png" alt="Hank Schrader">
+                <figcaption>Kuva: <a href="https://en.wikipedia.org/wiki/Hank_Schrader" target="_blank" rel="noopener">Wikipedia</a></figcaption>
+            </figure>
+            <p>Hank Schrader on Walter Whiten lanko ja DEA:n agentti Albuquerquessa. Hän on rempseä, itsevarma ja vahva työssään. Hän jahtaa sinnikkäästi mysteeristä Heisenbergiä tietämättä, että tämä on hänen oma sukulaisensa.</p>
 
+            <h2>Näyttelijä</h2>
+            <figure class="portrait right">
+                <img src="./images/dean-norris.jpg" alt="Dean Norris">
+                <figcaption>Kuva: <a href="https://en.wikipedia.org/wiki/Dean_Norris" target="_blank" rel="noopener">Wikipedia</a></figcaption>
+            </figure>
+            <p>Hankia näyttelee yhdysvaltalainen Dean Norris (s. 1963). Ennen Breaking Badia hän oli tehnyt pitkän uran sivuosissa elokuvissa ja televisiosarjoissa. Hank-rooli teki hänestä tunnetun, ja myöhemmin hän on esiintynyt muun muassa sarjassa Under the Dome.</p>
+
+                <figure class="video">
+                    <iframe src="https://www.youtube-nocookie.com/embed/HIS4imvHPwk" title="Hank Schrader's 7 Most Badass Moments" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+                    <figcaption>Hank Schraderin parhaat hetket Breaking Badissa. Video: <a href="https://www.youtube.com/watch?v=HIS4imvHPwk" target="_blank" rel="noopener">YouTube</a></figcaption>
+                </figure>
+        </article>
     </div>
 
     <footer class="site-footer">
         <div class="footer-inner">
-            <img src="./images/Oulu_S.png" class="footer-logo">
+            <img src="./images/Oulu_S.png" class="footer-logo" alt="Oulu">
             <p>© Julius Rajaniemi | 2026 | All rights reserved.</p>
             <p>Sivuston tekstit ovat tekijän omia. Oulun logo ja tyyli kuuluvat Oulun kaupungille (ouka.fi).</p>
         </div>

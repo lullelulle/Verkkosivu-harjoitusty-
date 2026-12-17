@@ -12,31 +12,44 @@
 </head>
 
 <body>
-    <div>
-        <header>
-            <img src="./images/Oulu_S (3).png" class="header-logo" alt="Oulu">
-        </header>
-
-        <div id="content">
-            <nav>
+    <header>
+        <div class="header-inner">
+            <nav aria-label="Päävalikko">
                 <a href="index.html" class="nav-item">Etusivu</a>
                 <a href="index2.html" class="nav-item">Walter White</a>
                 <a href="index3.html" class="nav-item">Hank Schrader</a>
-                <a href="index4.html" class="nav-item">Mike Ehrmantraut</a>
+                <a href="index4.html" class="nav-item" aria-current="page">Mike Ehrmantraut</a>
             </nav>
-            
-            <article>
-                <h1>Mike Ehrmantraut</h1>
-                <img src="./images/mike.png" alt="Mike Ehrmantraut" class="portrait">
-                <p>Mike Ehrmantraut on entinen poliisi ja Gus Fringin luottomies, joka hoitaa likaiset työt ja turvallisuusasiat. Hän on kokenut, tyyni ja tehokas, eikä hän suvaitse virheitä tai turhaa draamaa.</p>
-            </article>
+            <img src="./images/Oulu_S (3).png" class="header-logo" alt="Oulu">
         </div>
+    </header>
 
+    <div id="content">
+        <article>
+            <h1>Mike Ehrmantraut</h1>
+            <figure class="portrait">
+                <img src="./images/mike.png" alt="Mike Ehrmantraut">
+                <figcaption>Kuva: <a href="https://en.wikipedia.org/wiki/Mike_Ehrmantraut" target="_blank" rel="noopener">Wikipedia</a></figcaption>
+            </figure>
+            <p>Mike Ehrmantraut on entinen poliisi ja Gus Fringin luottomies, joka hoitaa likaiset työt ja turvallisuusasiat. Hän on kokenut, tyyni ja tehokas, eikä hän suvaitse virheitä tai turhaa draamaa.</p>
+
+            <h2>Näyttelijä</h2>
+            <figure class="portrait right">
+                <img src="./images/jonathan-banks.jpg" alt="Jonathan Banks">
+                <figcaption>Kuva: <a href="https://en.wikipedia.org/wiki/Jonathan_Banks" target="_blank" rel="noopener">Wikipedia</a></figcaption>
+            </figure>
+            <p>Mikea näyttelee yhdysvaltalainen Jonathan Banks (s. 1947). Hänellä on yli 40 vuoden ura, jonka aikana hän on esittänyt usein poliiseja ja roistoja. Mike-hahmo palasi myöhemmin Banksin esittämänä myös Breaking Badin esiosasarjassa Better Call Saul.</p>
+
+            <figure class="video">
+                <iframe src="https://www.youtube-nocookie.com/embed/7BE4QcwX4dU" title="Breaking Bad – No more half measures" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+                <figcaption>"No more half measures", jakso "Half Measures" (kausi 3). Video: <a href="https://www.youtube.com/watch?v=7BE4QcwX4dU" target="_blank" rel="noopener">YouTube</a></figcaption>
+            </figure>
+        </article>
     </div>
 
     <footer class="site-footer">
         <div class="footer-inner">
-            <img src="./images/Oulu_S.png" class="footer-logo">
+            <img src="./images/Oulu_S.png" class="footer-logo" alt="Oulu">
             <p>© Julius Rajaniemi | 2026 | All rights reserved.</p>
             <p>Sivuston tekstit ovat tekijän omia. Oulun logo ja tyyli kuuluvat Oulun kaupungille (ouka.fi).</p>
         </div>
